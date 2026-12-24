@@ -4,6 +4,7 @@ import { createSupabase } from "@/lib/supabase";
 import { METIERS } from "@/lib/metiers";
 import Link from "next/link";
 import SiteHeader from "@/app/components/SiteHeader";
+import Neige from "@/app/components/Neige";
 
 type Salon = { id: string; nom: string; metier: string; ville: string | null; adresse: string | null; description: string | null; slug: string | null };
 
@@ -115,6 +116,7 @@ export default function HomePage() {
         <div style={{ position:"absolute", inset:0, background:"linear-gradient(160deg, #f5ede0 0%, #ede0d4 30%, #e0d0c0 60%, #d4c4b0 100%)" }} />
         <div style={{ position:"absolute", inset:0, background:"radial-gradient(ellipse 80% 60% at 70% 40%, rgba(200,160,96,0.18) 0%, transparent 70%)" }} />
         <div style={{ position:"absolute", inset:0, background:"radial-gradient(ellipse 60% 80% at 20% 80%, rgba(168,200,160,0.15) 0%, transparent 60%)" }} />
+        <Neige />
 
         {/* Texte décoratif background */}
         <div aria-hidden style={{ position:"absolute", bottom:-60, right:-60, fontFamily:"'Cormorant Garamond',serif", fontSize:"28vw", fontWeight:700, color:"rgba(255,255,255,0.25)", lineHeight:1, userSelect:"none", pointerEvents:"none", letterSpacing:"-0.04em" }}>
